@@ -5,4 +5,4 @@
 
 ## 2.1. Se debe crear un organizador gráfico (cuadro sinóptico), donde se resuma cada uno de las temáticas que el texto hace referencia a los Errores en un programa
 
-![Imagen de WhatsApp 2025-01-20 a las 08 19 39_22585344](https://github.com/user-attachments/assets/8cb56d00-0a64-43a0-a759-fb99d093e005)
+![Gráfica Cuadro Sinóptico Creativo Colores Pastel](https://github.com/user-attachments/assets/c05e9223-3eef-48a4-b80c-473172630026)
